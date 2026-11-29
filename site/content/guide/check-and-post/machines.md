@@ -169,7 +169,10 @@ Genmitsu 3030-PROVer Ultra**, paired with the **Grbl 1.1** post. These
 files state only the travel and the spindle that the makers publish (the
 3030-PROVer Ultra also states its 2,000 mm/min axis rate). They state no
 machine-Z retract, so the Z lift stays in the work offset, and each tool
-change is an M0 stop.
+change is an M0 stop. On the 3030-PROVer Ultra you set the spindle speed by
+hand on the spindle. The posted S word does not set it: CamCraft checks the
+speed against 6,000 to 30,000 rpm only, so set the spindle to the posted
+speed yourself.
 **grblHAL 3-axis** and
 **TinyG 3-axis** are generic controller examples. Check their travel,
 spindle and retract settings against your actual machine before use. For a

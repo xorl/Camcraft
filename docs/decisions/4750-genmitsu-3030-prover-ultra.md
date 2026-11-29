@@ -33,6 +33,11 @@ summaries. The SainSmart pages refused a direct read (HTTP 429).
 - **Chosen: no `safe_retract` and no coolant**, as for the #3071 frames: no
   maker figure states where machine Z0 sits, and no coolant ships.
 - **Chosen: `kind: router`**, as the other hobby frames.
-- **Open: the spindle speed control.** The manual names six speed levels on
-  the spindle. If the S word does not set the speed on this machine, the
-  rpm range is still the right limit for the check.
+- **Chosen: keep the rpm range, with a manual spindle.** The operator sets
+  the spindle speed by hand on the spindle (the manual names six speed
+  levels; the owner confirmed manual setting, PR #4644). The S word does not
+  set the speed. The 6,000 to 30,000 rpm range stays as the limit for the
+  check, and the site guide tells the operator to set the posted speed.
+- **Not verified on a machine.** The owner does not have the machine yet.
+  The speed and spindle figures are not compared with `$110`-`$112` and
+  `$30`/`$31` on a real controller.
